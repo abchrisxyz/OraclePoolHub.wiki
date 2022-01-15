@@ -1,5 +1,3 @@
-# Resources
-
 List of useful resources.
 
 ## Code
