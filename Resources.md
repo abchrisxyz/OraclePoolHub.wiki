@@ -5,7 +5,7 @@ List of useful resources.
 - [Oracle Core repo](https://github.com/ergoplatform/oracle-core)
 - [Smart contracts](https://github.com/scalahub/OraclePool)
   - [V1](https://github.com/scalahub/OraclePool/tree/v2/src/main/scala/oraclepool/v1) i.e. current ERG/USD and ETH/USD pools. Should be the same as these [ergoscript files](https://github.com/ergoplatform/oracle-core/tree/master/smart-contracts/v0.2) in the oracle-core repo.
-  - [V2](https://github.com/scalahub/OraclePool/blob/v2/src/main/scala/oraclepool/v2/Contracts.scala)
+  - [V2](https://github.com/scalahub/OraclePool/tree/v2/src/main/scala/oraclepool/v2)
 - [Luivatra's ETH/USD branch](https://github.com/Luivatra/oracle-core/commits/eth-connector) as an example of what's needed to build a new connector
 
 # Docs
