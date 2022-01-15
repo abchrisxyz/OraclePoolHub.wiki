@@ -1,8 +1,7 @@
-# Wireframe
 Kind of a sitemap showing what's goes where and what is needed.
 This is not a description of the MVP, more of a placeholder for ideas, thoughts and longer term objectives.
 
-## Landing page
+# Landing page
 I want to:
 - Learn more --> links to Docs
 - Inspect pools & oracles --> links to Pool Explorer & Oracle Explorer
@@ -10,12 +9,12 @@ I want to:
 - Create a pool --> links to Launcher
 - Fund a pool --> links to Funding
 
-## Sections/Components
+# Sections/Components
 
-### Docs
+## Docs
 A section providing easy to understand explanations of oracle pools and related concepts.
 
-### Pool explorer
+## Pool explorer
 Purpose: Find all there is to know about a pool.
 
 Things to show:
@@ -33,7 +32,7 @@ Things to show:
 
 - Pool usage, e.g. number of dapps or number of transactions relying on  a given pool's data. (Is this trackable from txs? Check sigmausd transactions for presence of ERG/USD data-inputs).
 
-### Oracle explorer
+## Oracle explorer
 List of operating and aspiring oracle operators.
 
 For each oracle, shows:
@@ -47,7 +46,7 @@ For each oracle, shows:
  - % accepted/rejected datapoints
  - % of collections
 
-### Registration
+## Registration
 Enroll aspiring oracle operators.
 
 Need to collect:
@@ -58,7 +57,7 @@ Need to collect:
   - Social media handle (Discord/Telegram/Twitter)
   - Email (can imagine some pool owner would like to the possibility of reaching to oracle operators)
 
-### Launcher
+## Launcher
 Guided workflow to launch a pool.
 
 Steps/forms:
@@ -85,6 +84,6 @@ Steps/forms:
  
 - Find pool --> Invite user to fund the pool and link to Funding
 
-### Funding
+## Funding
 Display current pool funding and provide instructions (i.e. where to send ERG to).
 Not sure if necessary as funding is pretty straight forward. Might be good to highlight the fact pools need funding to operate.
