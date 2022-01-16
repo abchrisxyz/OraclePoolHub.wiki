@@ -68,11 +68,13 @@ Steps/forms:
 - Pool Configuration
   - Source (e.g. coingecko ticker/url/api)
   - Number of oracles
-  - Consesus number
+  - Consensus number
   - Deviation parameter
   - Epoch preparation duration (in number of blocks)
   - Live epoch length (in number of blocks)
   - (Staked amount - not supported by oracle core yet)
+
+- Generate custom oracle connector and make available for download
 
 - Oracle selection
   - Random (from list of operators satisfying criteria, e.g. has verified address)
