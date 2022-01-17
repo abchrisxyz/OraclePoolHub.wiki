@@ -80,11 +80,11 @@ Steps/forms:
   - Random (from list of operators satisfying criteria, e.g. has verified address)
   - Handpick from register
 
+- Collect funds (amount TBD) for initial pool funding and to cover pool creation transactions. This also helps prevent the creation of useless pools.
+
 - Launch (this is where we interact with the chain)
   - Mint pool and oracle tokens (CHECK: does this need to be signed by pool creator, or could it be done by hub owned wallet?)
   - Distribute oracle tokens to selected operators
- 
-- Find pool --> Invite user to fund the pool and link to Funding
 
 ## Funding
 Display current pool funding and provide instructions (i.e. where to send ERG to).
