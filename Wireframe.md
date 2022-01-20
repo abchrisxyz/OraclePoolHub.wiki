@@ -56,6 +56,7 @@ Need to collect:
   - Proof of address ownership (verified trhough small tx or even using custom tokens instead of ERG)
   - Social media handle (Discord/Telegram/Twitter)
   - Email (can imagine some pool owner would like to the possibility of reaching to oracle operators)
+  - Urbit [Visor](https://github.com/dcSpark/urbit-visor)?
 
 ## Launcher
 Guided workflow to launch a pool.
