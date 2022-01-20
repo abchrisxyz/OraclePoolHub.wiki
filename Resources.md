@@ -20,4 +20,5 @@ List of useful resources.
 
 - [Ergo Cast video](https://www.youtube.com/watch?v=pTV1F-fZgG8)
 - [Robert Kornacki interview](https://www.youtube.com/watch?v=QcNZYhAa2xU)
+- [Waves Enterprise article](https://finance.yahoo.com/news/ergo-waves-enterprise-partnership-building-111500365.html)
 
