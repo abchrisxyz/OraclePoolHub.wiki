@@ -51,9 +51,10 @@ Enroll aspiring oracle operators.
 
 Need to collect:
 
-- Address
+- Address, with verified ownership through:
+  - sending small amount to project address
+  - Nautilus wallet message signing ?
 - Optional verification levels
-  - Proof of address ownership (verified trhough small tx or even using custom tokens instead of ERG)
   - Social media handle (Discord/Telegram/Twitter)
   - Email (can imagine some pool owner would like to the possibility of reaching to oracle operators)
   - Urbit [Visor](https://github.com/dcSpark/urbit-visor)?
